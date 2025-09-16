@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Meu Portfólio</title>
+  
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+  
+  <link rel="stylesheet" href="style.css"/>
+  
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<div id="intro">
+  <ul class="floating-squares">
+    <li></li> <li></li> <li></li> <li></li> <li></li>
+    <li></li> <li></li> <li></li> <li></li> <li></li>
+  </ul>
+  <div class="intro-content">
+    <h1 id="typing-text"></h1>
+    <button id="start-btn">Iniciar</button>
+  </div>
+</div>
+
+<div id="main-content" class="hidden">
+  
+  <header class="main-header">
+    <div class="hamburger-menu">
+      <div class="bar"></div>
+      <div class="bar"></div>
+      <div class="bar"></div>
+    </div>
+    
+    <nav class="main-nav">
+      <ul>
+        <li><a href="#inicio-main">Início</a></li>
+        <li><a href="#sobre">Sobre</a></li>
+        <li><a href="#projetos">Projetos</a></li>
+        <li><a href="#contato">Contato</a></li>
+      </ul>
+      <div class="theme-switch-wrapper">
+        <i class="fas fa-sun"></i>
+        <label class="theme-switch" for="checkbox">
+          <input type="checkbox" id="checkbox" />
+          <div class="slider round"></div>
+        </label>
+        <i class="fas fa-moon"></i>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section id="inicio-main" class="content-section">
+      <div class="section-container welcome-section">
+        <h2>Bem-vindo(a) ao Meu Mundo Digital</h2>
+        <p>Explore meus projetos e conheça um pouco mais sobre minha jornada na programação.</p>
+        <a href="#sobre" class="scroll-down-indicator" aria-label="Rolar para a próxima seção">
+          <span></span>
+        </a>
+      </div>
+    </section>
+
+    <section id="sobre" class="content-section">
+      <div class="section-container">
+        <img src="foto-perfil.jpg" alt="Hasten Foto" class="profile-picture">
+        <h2>Sobre Mim</h2>
+        <p>
+          Olá! Me chamo Hasten, atualmente sou desenvolvedor ativo em pesquisas utilizando a linguagem Python, porém, tenho conhecimento em outras como Java, C++, e estou aprimorando minhas habilidades em JS, HTML e CSS.
+        </p>
+      </div>
+    </section>
+
+    <section id="projetos" class="content-section">
+      <div class="section-container">
+        <h2>Meus Projetos</h2>
+        <p>
+          Aqui você encontrará uma seleção dos meus melhores trabalhos. Cada projeto foi um desafio único e uma oportunidade de aprendizado.
+        </p>
+        <div class="project-card">
+          <h3>API REST TO-DO LIST</h3>
+          <p><strong>Tecnologias:</strong> Spring Boot, PostgreSQL, Java</p>
+          <a href="https://github.com/Hasten-Coubath/desafio" target="_blank">Ver Repositório no Github</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="contato" class="content-section">
+      <div class="section-container">
+        <h2>Contato</h2>
+        <p>
+          Gostou do que viu? Vamos conversar! Você pode me encontrar nas redes abaixo.
+        </p>
+        <div class="social-links">
+          <a href="https://github.com/Hasten-Coubath" target="_blank" class="social-icon" aria-label="GitHub"><i class="fab fa-github"></i></a>
+          <a href="https://br.linkedin.com/in/hasten-coubath" target="_blank" class="social-icon" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+          <a href="http://lattes.cnpq.br/2810793897574930" target="_blank" class="social-icon" aria-label="Currículo Lattes"><i class="fas fa-graduation-cap"></i></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+</div>
+
+  <script src="script.js"></script>
+</body>
+</html>

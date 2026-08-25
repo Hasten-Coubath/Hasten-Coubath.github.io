@@ -3,13 +3,18 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Meu Portfólio</title>
-  
+  <title>Hasten Coubath — Portfólio</title>
+  <meta name="description" content="Portfólio de Hasten Coubath Torres da Frota, estudante de Ciência da Computação focado em Análise e Ciência de Dados, IA aplicada e automação." />
+
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Poppins:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
-  
+
   <link rel="stylesheet" href="style.css"/>
-  
-  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Poppins:wght@400;600&display=swap" rel="stylesheet">
 </head>
 <body>
 
@@ -19,43 +24,66 @@
     <li></li> <li></li> <li></li> <li></li> <li></li>
   </ul>
   <div class="intro-content">
+    <span class="intro-eyebrow">Olá, eu sou</span>
     <h1 id="typing-text"></h1>
-    <button id="start-btn">Iniciar</button>
+    <p class="intro-subtitle">Ciência da Computação &middot; Dados &amp; IA</p>
+    <button id="start-btn">Explorar portfólio <i class="fas fa-arrow-right"></i></button>
   </div>
 </div>
 
 <div id="main-content" class="hidden">
-  
+
   <header class="main-header">
-    <div class="hamburger-menu">
-      <div class="bar"></div>
-      <div class="bar"></div>
-      <div class="bar"></div>
-    </div>
-    
-    <nav class="main-nav">
-      <ul>
-        <li><a href="#inicio-main">Início</a></li>
-        <li><a href="#sobre">Sobre</a></li>
-        <li><a href="#projetos">Projetos</a></li>
-        <li><a href="#contato">Contato</a></li>
-      </ul>
-      <div class="theme-switch-wrapper">
-        <i class="fas fa-sun"></i>
-        <label class="theme-switch" for="checkbox">
-          <input type="checkbox" id="checkbox" />
-          <div class="slider round"></div>
-        </label>
-        <i class="fas fa-moon"></i>
+    <div class="main-nav">
+      <a href="#inicio-main" class="logo">HC<span>.</span></a>
+
+      <div class="hamburger-menu" aria-label="Abrir menu" role="button" tabindex="0">
+        <div class="bar"></div>
+        <div class="bar"></div>
+        <div class="bar"></div>
       </div>
-    </nav>
+
+      <nav class="nav-links">
+        <ul>
+          <li><a href="#inicio-main">Início</a></li>
+          <li><a href="#sobre">Sobre</a></li>
+          <li><a href="#habilidades">Habilidades</a></li>
+          <li><a href="#experiencia">Experiência</a></li>
+          <li><a href="#projetos">Projetos</a></li>
+          <li><a href="#contato">Contato</a></li>
+        </ul>
+        <div class="theme-switch-wrapper">
+          <i class="fas fa-sun"></i>
+          <label class="theme-switch" for="checkbox">
+            <input type="checkbox" id="checkbox" />
+            <div class="slider round"></div>
+          </label>
+          <i class="fas fa-moon"></i>
+        </div>
+      </nav>
+    </div>
   </header>
 
   <main>
-    <section id="inicio-main" class="content-section">
-      <div class="section-container welcome-section">
-        <h2>Bem-vindo(a) ao Meu Mundo Digital</h2>
-        <p>Explore meus projetos e conheça um pouco mais sobre minha jornada na programação.</p>
+    <section id="inicio-main" class="content-section hero-section">
+      <div class="section-container hero-container">
+        <p class="eyebrow reveal">Portfólio &middot; 2026</p>
+        <h1 class="hero-title reveal">Hasten Coubath<br><span class="accent-text">Torres da Frota</span></h1>
+        <p class="hero-role reveal">Estudante de Ciência da Computação &middot; Análise e Ciência de Dados &middot; IA aplicada</p>
+        <p class="hero-desc reveal">
+          Aplico tecnologia e dados na criação de soluções seguras e eficientes, orientadas às
+          necessidades dos usuários, à tomada de decisões e à geração de resultados — em colaboração
+          com diferentes equipes.
+        </p>
+        <div class="hero-actions reveal">
+          <a href="#projetos" class="btn btn-primary">Ver projetos</a>
+          <a href="#contato" class="btn btn-outline">Fale comigo</a>
+        </div>
+        <div class="hero-socials reveal">
+          <a href="https://github.com/Hasten-Coubath" target="_blank" rel="noopener" class="social-icon" aria-label="GitHub"><i class="fab fa-github"></i></a>
+          <a href="https://br.linkedin.com/in/hasten-coubath" target="_blank" rel="noopener" class="social-icon" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+          <a href="mailto:hastenfrota@gmail.com" class="social-icon" aria-label="E-mail"><i class="fas fa-envelope"></i></a>
+        </div>
         <a href="#sobre" class="scroll-down-indicator" aria-label="Rolar para a próxima seção">
           <span></span>
         </a>
@@ -64,43 +92,345 @@
 
     <section id="sobre" class="content-section">
       <div class="section-container">
-        <img src="foto-perfil.jpg" alt="Hasten Foto" class="profile-picture">
-        <h2>Sobre Mim</h2>
-        <p>
-          Olá! Me chamo Hasten, atualmente sou desenvolvedor ativo em pesquisas utilizando a linguagem Python, porém, tenho conhecimento em outras como Java, C++, e estou aprimorando minhas habilidades em JS, HTML e CSS.
-        </p>
+        <p class="eyebrow reveal">01 &middot; Sobre</p>
+        <h2 class="reveal">Quem sou eu</h2>
+
+        <div class="about-grid reveal">
+          <div class="about-photo-wrap">
+            <img src="foto-perfil.jpg" alt="Foto de Hasten Coubath" class="profile-picture">
+            <div class="about-facts">
+              <div class="fact">
+                <i class="fas fa-location-dot"></i>
+                <span>Fortaleza &ndash; CE</span>
+              </div>
+              <div class="fact">
+                <i class="fas fa-graduation-cap"></i>
+                <span>UNIFOR &middot; 6º semestre</span>
+              </div>
+              <div class="fact">
+                <i class="fas fa-language"></i>
+                <span>Inglês C1 Advanced/Business</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="about-text">
+            <p>
+              Estudante de Ciência da Computação na UNIFOR, com foco em Análise e Ciência de Dados,
+              IA aplicada e automação. Experiência prática com Python, SQL, Pandas e PostgreSQL em
+              extração, tratamento e análise de dados em larga escala, além de APIs, integração de
+              sistemas, arquitetura da informação e mapeamento de processos.
+            </p>
+            <p>
+              Busco aplicar tecnologia e dados na criação de soluções seguras e eficientes,
+              orientadas às necessidades dos usuários, à tomada de decisões e à geração de
+              resultados, sempre em colaboração com diferentes equipes.
+            </p>
+
+            <div class="education-card">
+              <h3><i class="fas fa-graduation-cap"></i> Formação</h3>
+              <div class="education-item">
+                <strong>Ciência da Computação &mdash; UNIFOR</strong>
+                <span>6º semestre &middot; Previsão de conclusão: 2027</span>
+              </div>
+              <h3 class="courses-title"><i class="fas fa-certificate"></i> Cursos relevantes</h3>
+              <ul class="courses-list">
+                <li>Implementando Banco de Dados &mdash; Fundação Bradesco</li>
+                <li>Administrando Banco de Dados &mdash; Fundação Bradesco</li>
+                <li>Arquitetura de Software</li>
+                <li>Introdução à Análise de Dados para Pesquisa no SUS</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="habilidades" class="content-section">
+      <div class="section-container">
+        <p class="eyebrow reveal">02 &middot; Habilidades</p>
+        <h2 class="reveal">Habilidades técnicas</h2>
+        <p class="section-lead reveal">Ferramentas e competências que uso no dia a dia para transformar dados em decisões.</p>
+
+        <div class="skills-grid reveal">
+          <div class="skill-card">
+            <div class="skill-card-icon"><i class="fas fa-code"></i></div>
+            <h3>Linguagens principais</h3>
+            <div class="tag-list">
+              <span class="tag">Python</span>
+              <span class="tag">SQL</span>
+              <span class="tag">Java</span>
+            </div>
+          </div>
+
+          <div class="skill-card">
+            <div class="skill-card-icon"><i class="fas fa-laptop-code"></i></div>
+            <h3>Outras linguagens</h3>
+            <div class="tag-list">
+              <span class="tag">C++</span>
+              <span class="tag">JavaScript</span>
+              <span class="tag">TypeScript</span>
+            </div>
+          </div>
+
+          <div class="skill-card">
+            <div class="skill-card-icon"><i class="fas fa-chart-line"></i></div>
+            <h3>Dados &amp; IA</h3>
+            <div class="tag-list">
+              <span class="tag">Pandas</span>
+              <span class="tag">Matplotlib</span>
+              <span class="tag">Tratamento de Dados</span>
+              <span class="tag">Visualização de Dados</span>
+              <span class="tag">Machine Learning</span>
+              <span class="tag">Visão Computacional</span>
+            </div>
+          </div>
+
+          <div class="skill-card">
+            <div class="skill-card-icon"><i class="fas fa-database"></i></div>
+            <h3>Banco de Dados &amp; Integração</h3>
+            <div class="tag-list">
+              <span class="tag">PostgreSQL</span>
+              <span class="tag">APIs REST</span>
+              <span class="tag">JPA</span>
+              <span class="tag">Postman</span>
+              <span class="tag">Integração de Sistemas</span>
+            </div>
+          </div>
+
+          <div class="skill-card">
+            <div class="skill-card-icon"><i class="fas fa-diagram-project"></i></div>
+            <h3>Tecnologia &amp; Processos</h3>
+            <div class="tag-list">
+              <span class="tag">Automação com Python</span>
+              <span class="tag">Mapeamento de Processos</span>
+              <span class="tag">Análise de Fluxos</span>
+              <span class="tag">Arquitetura da Informação</span>
+              <span class="tag">Documentação Técnica</span>
+            </div>
+          </div>
+
+          <div class="skill-card">
+            <div class="skill-card-icon"><i class="fas fa-code-branch"></i></div>
+            <h3>Versionamento</h3>
+            <div class="tag-list">
+              <span class="tag">Git</span>
+              <span class="tag">GitHub</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="competencies reveal">
+          <h3><i class="fas fa-people-group"></i> Competências</h3>
+          <div class="tag-list">
+            <span class="tag tag-outline">Visão analítica</span>
+            <span class="tag tag-outline">Raciocínio lógico</span>
+            <span class="tag tag-outline">Orientação a resultados</span>
+            <span class="tag tag-outline">Comunicação</span>
+            <span class="tag tag-outline">Trabalho em equipe</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="experiencia" class="content-section">
+      <div class="section-container">
+        <p class="eyebrow reveal">03 &middot; Experiência</p>
+        <h2 class="reveal">Trajetória</h2>
+
+        <div class="timeline">
+          <div class="timeline-item reveal">
+            <div class="timeline-marker timeline-marker-primary"></div>
+            <div class="timeline-content">
+              <span class="timeline-badge">Profissional</span>
+              <h3>Nexus Scan &mdash; Membro da Equipe de Tecnologia</h3>
+              <span class="timeline-meta">Projeto contratado &middot; 05/2026 &ndash; Presente</span>
+              <p>
+                Integrante de equipe de seis pessoas responsável pelo desenvolvimento de uma
+                plataforma preventiva para escolas. Atuação em arquitetura da informação, definição
+                de jornadas, organização de interfaces e documentação técnica dos fluxos, alinhando
+                requisitos às necessidades dos usuários.
+              </p>
+            </div>
+          </div>
+
+          <div class="timeline-item reveal">
+            <div class="timeline-marker"></div>
+            <div class="timeline-content">
+              <span class="timeline-badge timeline-badge-alt">Acadêmico</span>
+              <h3>PET Saúde Digital &mdash; Bolsista</h3>
+              <span class="timeline-meta">UNIFOR &middot; 08/2025 &ndash; Presente</span>
+              <p>
+                Extração, tratamento e análise de dados do SUS utilizando Python, além do
+                mapeamento de processos e fluxos de atendimento para identificação de gargalos,
+                melhoria de indicadores e apoio à transformação digital na saúde pública.
+              </p>
+            </div>
+          </div>
+
+          <div class="timeline-item reveal">
+            <div class="timeline-marker"></div>
+            <div class="timeline-content">
+              <span class="timeline-badge timeline-badge-alt">Acadêmico</span>
+              <h3>SynapseLab</h3>
+              <span class="timeline-meta">UNIFOR &middot; 05/2025 &ndash; 04/2026</span>
+              <p>
+                Coautoria em artigos sobre Zero Trust em IoT e análise de redes complexas, com
+                implementação de modelos computacionais, geração e análise de dados, revisão
+                bibliográfica e escrita científica.
+              </p>
+            </div>
+          </div>
+        </div>
       </div>
     </section>
 
     <section id="projetos" class="content-section">
       <div class="section-container">
-        <h2>Meus Projetos</h2>
-        <p>
-          Aqui você encontrará uma seleção dos meus melhores trabalhos. Cada projeto foi um desafio único e uma oportunidade de aprendizado.
+        <p class="eyebrow reveal">04 &middot; Projetos</p>
+        <h2 class="reveal">Projetos de destaque</h2>
+        <p class="section-lead reveal">
+          Uma seleção dos meus melhores trabalhos. Cada projeto foi um desafio único e uma
+          oportunidade de aprendizado.
         </p>
-        <div class="project-card">
-          <h3>API REST TO-DO LIST</h3>
-          <p><strong>Tecnologias:</strong> Spring Boot, PostgreSQL, Java</p>
-          <a href="https://github.com/Hasten-Coubath/desafio" target="_blank">Ver Repositório no Github</a>
+
+        <div class="projects-grid reveal">
+          <article class="project-card">
+            <div class="project-card-head">
+              <h3>Análise de Redes Complexas em Saúde Pública &mdash; Ceará</h3>
+              <span class="status-badge status-done">Finalizado</span>
+            </div>
+            <p>
+              Coleta e análise da base completa de dados públicos de saúde do SUS para os 184
+              municípios do Ceará, cobrindo o período de 2014 a 2024. Aplicação de grafos e redes
+              complexas para representar a distribuição dos serviços e fluxos assistenciais,
+              apoiando avaliações de professores da área médica.
+            </p>
+            <div class="tag-list">
+              <span class="tag">Python</span>
+              <span class="tag">Redes Complexas</span>
+              <span class="tag">Dados do SUS</span>
+              <span class="tag">Folium / Geoprocessamento</span>
+            </div>
+            <div class="map-triggers">
+              <button type="button" class="map-trigger" data-src="mapa_grafo_2014_2018.html" data-label="Rede assistencial do Ceará — 2014–2018">
+                <i class="fas fa-diagram-project"></i> Mapa 2014&ndash;2018
+              </button>
+              <button type="button" class="map-trigger" data-src="mapa_grafo_2019_2024.html" data-label="Rede assistencial do Ceará — 2019–2024">
+                <i class="fas fa-diagram-project"></i> Mapa 2019&ndash;2024
+              </button>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-card-head">
+              <h3>Visão Computacional &mdash; Classificação de Imagens com IA</h3>
+              <span class="status-badge status-progress">Em desenvolvimento</span>
+            </div>
+            <p>
+              Desenvolvimento de modelo em Python para classificação de imagens de animais,
+              envolvendo organização do dataset, pré-processamento, treinamento e avaliação de
+              desempenho.
+            </p>
+            <div class="tag-list">
+              <span class="tag">Python</span>
+              <span class="tag">Machine Learning</span>
+              <span class="tag">Visão Computacional</span>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-card-head">
+              <h3>API To-Do List (Back-end)</h3>
+              <span class="status-badge status-done">Finalizado</span>
+            </div>
+            <p>
+              Desenvolvimento de API RESTful em Java com Spring Boot, PostgreSQL e JPA, aplicando
+              arquitetura MVC, operações CRUD e persistência de dados.
+            </p>
+            <div class="tag-list">
+              <span class="tag">Java</span>
+              <span class="tag">Spring Boot</span>
+              <span class="tag">PostgreSQL</span>
+              <span class="tag">JPA</span>
+            </div>
+            <a href="https://github.com/Hasten-Coubath/desafio" target="_blank" rel="noopener" class="project-link">
+              Ver repositório no GitHub <i class="fas fa-arrow-up-right-from-square"></i>
+            </a>
+          </article>
         </div>
       </div>
     </section>
 
     <section id="contato" class="content-section">
       <div class="section-container">
-        <h2>Contato</h2>
-        <p>
-          Gostou do que viu? Vamos conversar! Você pode me encontrar nas redes abaixo.
+        <p class="eyebrow reveal">05 &middot; Contato</p>
+        <h2 class="reveal">Vamos conversar?</h2>
+        <p class="section-lead reveal">
+          Gostou do que viu? Estou aberto a novas oportunidades, colaborações e projetos.
+          Me encontre nos canais abaixo.
         </p>
-        <div class="social-links">
-          <a href="https://github.com/Hasten-Coubath" target="_blank" class="social-icon" aria-label="GitHub"><i class="fab fa-github"></i></a>
-          <a href="https://br.linkedin.com/in/hasten-coubath" target="_blank" class="social-icon" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
-          <a href="http://lattes.cnpq.br/2810793897574930" target="_blank" class="social-icon" aria-label="Currículo Lattes"><i class="fas fa-graduation-cap"></i></a>
+
+        <div class="contact-grid reveal">
+          <a href="mailto:hastenfrota@gmail.com" class="contact-card">
+            <i class="fas fa-envelope"></i>
+            <span class="contact-label">E-mail</span>
+            <span class="contact-value">hastenfrota@gmail.com</span>
+          </a>
+          <a href="tel:+5585991623260" class="contact-card">
+            <i class="fas fa-phone"></i>
+            <span class="contact-label">Telefone</span>
+            <span class="contact-value">(85) 9 9162-3260</span>
+          </a>
+          <a href="https://br.linkedin.com/in/hasten-coubath" target="_blank" rel="noopener" class="contact-card">
+            <i class="fab fa-linkedin-in"></i>
+            <span class="contact-label">LinkedIn</span>
+            <span class="contact-value">/in/hasten-coubath</span>
+          </a>
+          <a href="https://github.com/Hasten-Coubath" target="_blank" rel="noopener" class="contact-card">
+            <i class="fab fa-github"></i>
+            <span class="contact-label">GitHub</span>
+            <span class="contact-value">Hasten-Coubath</span>
+          </a>
+          <a href="http://lattes.cnpq.br/2810793897574930" target="_blank" rel="noopener" class="contact-card">
+            <i class="fas fa-graduation-cap"></i>
+            <span class="contact-label">Currículo Lattes</span>
+            <span class="contact-value">Ver currículo</span>
+          </a>
+          <div class="contact-card contact-card-static">
+            <i class="fas fa-location-dot"></i>
+            <span class="contact-label">Localização</span>
+            <span class="contact-value">Fortaleza &ndash; CE, Brasil</span>
+          </div>
         </div>
       </div>
     </section>
   </main>
 
+  <footer class="main-footer">
+    <p>&copy; <span id="year"></span> Hasten Coubath Torres da Frota. Feito com dedicação e algumas xícaras de café.</p>
+  </footer>
+
+</div>
+
+<div id="map-modal" class="map-modal" aria-hidden="true">
+  <div class="map-modal-backdrop" data-close-map></div>
+  <div class="map-modal-panel" role="dialog" aria-modal="true" aria-labelledby="map-modal-title">
+    <div class="map-modal-header">
+      <h3 id="map-modal-title">Visualização da rede</h3>
+      <div class="map-modal-actions">
+        <a id="map-modal-open" href="#" target="_blank" rel="noopener" class="map-modal-fullscreen" aria-label="Abrir em nova aba">
+          <i class="fas fa-arrow-up-right-from-square"></i>
+        </a>
+        <button type="button" class="map-modal-close" data-close-map aria-label="Fechar">
+          <i class="fas fa-xmark"></i>
+        </button>
+      </div>
+    </div>
+    <div class="map-modal-body">
+      <iframe id="map-modal-frame" title="Mapa da rede assistencial" loading="lazy"></iframe>
+    </div>
+  </div>
 </div>
 
   <script src="script.js"></script>
